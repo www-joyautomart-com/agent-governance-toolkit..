@@ -37,7 +37,7 @@ classifiers = [
     "Topic :: Security :: Cryptography",
 ]
 dependencies = [
-    "cryptography>=46.0.7,<47.0",
+    "cryptography>=46.0.7,<50.0",
 ]
 
 [project.optional-dependencies]
